@@ -1,0 +1,48 @@
+body{
+  font-family: Arial;
+  padding:20px;
+  background:#f4f4f4;
+  color:black;
+  transition:0.3s;
+}
+
+header{
+  text-align:center;
+  padding:30px;
+  background:#4a90e2;
+  color:white;
+  border-radius:10px;
+}
+
+section{
+  background:white;
+  padding:20px;
+  margin-top:20px;
+  border-radius:10px;
+}
+
+.project{
+  border-left:4px solid #4a90e2;
+  padding-left:10px;
+  margin-bottom:15px;
+}
+
+input, textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+}
+
+button{
+  padding:10px 20px;
+  cursor:pointer;
+}
+
+.dark{
+  background:#121212;
+  color:white;
+}
+
+.dark section{
+  background:#1f1f1f;
+}
